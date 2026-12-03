@@ -8,14 +8,12 @@ An end-to-end exploratory data analysis (EDA) and operational reporting project 
 
 Watch a walkthrough of the notebook, SQL data extraction, feature engineering, and visualizations:
 
-* **Video File / Link:** `[Add link to your video or upload it to your repo/release, e.g., ./IT_Ticket_Analysis_Walkthrough.mp4]`
+* **Video File / Link:** `[file:///C:/Users/KRISHNA%20RANA/Videos/IT%20Ticket%20Analysis%20Preview.mp4]`
 * **What’s Covered:**
   * Connecting to the `IT_Ticket` MySQL database and auditing data quality (0 nulls, 0 duplicates).
   * Engineering date parts (`Year`, `Month`, `Day`, `DayOfWeek`) and tracking SLA breaches against the 3-day target.
   * Exploring ticket volume by priority, severity, request category, and day of week.
   * Analyzing resolution times, customer satisfaction ratings, and feature correlations.
-
-> **Tip for GitHub:** GitHub Markdown does not natively auto-play `.mp4` files inside `README.md`—you can upload the video to a **GitHub Release**, **YouTube**, or **Google Drive**, link it here, and optionally include a clickable thumbnail preview image (`[![Watch the Demo](thumbnail.png)](YOUR_VIDEO_URL)`).
 
 ---
 
