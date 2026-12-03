@@ -43,11 +43,3 @@ The notebook is organized into structured stages covering data ingestion, auditi
 4. **Numerical Feature Correlations**
    * Correlation matrices (full and upper-triangle masked) inspecting linear relationships among numerical variables (`Employee_ID`, `Agent_ID`, `Resolution_Time_Days`, `Satisfaction_Rate`, `Year`, `Day`).
 
----
-
-## 📁 Project Structure
-
-```text
-├── IT_Ticket_Analysis.ipynb    # Main Jupyter Notebook with SQL load, EDA, & visualizations
-├── README.md                   # Project documentation
-└── requirements.txt            # Python dependencies (recommended)
